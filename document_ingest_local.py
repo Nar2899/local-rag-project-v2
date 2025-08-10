@@ -18,6 +18,7 @@ CHROMA_DIR = cfg['chroma']['persist_directory']
 client = chromadb.PersistentClient(path=CHROMA_DIR)
 model = SentenceTransformer(EMB_MODEL)
 
+
 def list_docs(folder):
     exts = ('.txt', '.md', '.pdf')
     return [p for p in Path(folder).rglob('*') if p.suffix.lower() in exts]
