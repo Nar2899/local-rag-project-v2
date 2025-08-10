@@ -1,0 +1,25 @@
+
+User registration, subscription, push notification these three are indepenent requests will get from sqs-que.
+
+For push notification and subscription we are getting end point url to call and do the transaction(Subscription/ send notification).
+
+in the same way if we get endpoint url in the userRequest we can do user registration as well same like above calling end point and post the user details.
+
+Expected  requests are:- 
+
+userRquest:
+
+id, name, email, deviceId, endpointUrl (to send the registration request).
+
+
+Subscription request:-
+
+id, endpointUrl.
+
+
+notificationRequest:-
+
+id, title, message, endpointUrl
+
+
+with above request formats we can achive and process requests indepenently by posting request to endpointUrl s.

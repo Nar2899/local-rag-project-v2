@@ -1,0 +1,13 @@
+embeddings:
+  model: all-MiniLM-L6-v2
+
+ollama:
+  model: mistral
+  endpoint: http://127.0.0.1:11434/api/generate
+
+ingestion:
+  chunk_size: 400
+  chunk_overlap: 50
+
+chroma:
+  persist_directory: ./chroma_db

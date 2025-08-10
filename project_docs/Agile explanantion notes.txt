@@ -1,0 +1,71 @@
+
+Modern approach.
+Agile:- 2 to 3 week -> work plan duration
+
+Zomato : 10 units (product backlog)
+
+Sprint :- duration 15 to 30.
+
+Sprint : 1 -> 15 days
+2 units work (sprint backlog)
+
+Scrun team-> 1 srcum master, around 7 developer/testing, 1 Product owner.
+
+2 units-> user stories.
+
+order service, food cart, fav section.
+
+2, 3,5,8,13
+
+2-> 1 day, 3 -> 2days,
+
+devloper can take 21 stories points max.-> 7days 
+
+Sprint 2.
+
+2 units+ pending (Spill over stories from last sprint)
+
+
+Sprint :- Sprint is nothing but dividing work in a chuncks in order to achieve product completeness
+15 days one sprint. 15 mins. Scrum call.
+
+application email daily. :- 15 days 
+
+1 day
+
+Jirat ticket tracking -> cart. Jira:- 1234. 4hrs log work. kanban board. 
+sprint retro:-> to discuss improvement areas, and rewards.
+
+
+
+Waterfallmodel. 
+10 units at a time
+
+3 months 
+
+5 features, 5 not good
+
+
+
+Java.
+
+Jdk 21.
+STS;- spring tool suit.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
